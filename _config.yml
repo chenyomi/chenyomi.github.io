@@ -134,4 +134,5 @@ exclude:
     "docker-compose.yml",
     ".env.qiniu",
     ".env.qiniu.example",
+    "apps",
   ]
