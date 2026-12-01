@@ -1,6 +1,6 @@
-# 前端面试题完整库（2025–2026）
+# 面试题完整库（2025–2026）
 
-可检索的前端面试题库站点，按社区与大厂近一年高频讨论整理，由浅入深覆盖：
+可检索的面试题库站点，按社区与大厂近一年高频讨论整理，由浅入深覆盖：
 
 - HTML / CSS / JavaScript 基础与进阶
 - 浏览器、网络、现代 CSS
@@ -9,6 +9,9 @@
 - 工程化、性能（含 INP）、安全
 - 状态与数据请求、前端系统设计
 - 手写题、可访问性、监控排查、测试、AI 协同
+- Java 基础、集合框架、JVM、并发编程
+- Spring / Spring Boot、MySQL / Redis / Kafka
+- Java 侧系统设计（幂等、秒杀、熔断限流等）
 
 ## 本地运行
 
@@ -19,7 +22,9 @@ npm run dev
 
 默认开发地址：`http://127.0.0.1:3847`
 
-在线地址（GitHub Pages）：https://chenyomi.github.io/frontend-interview-bank/
+在线地址：https://blog.chenyomi.top/frontend-interview-bank/
+
+源码（已推到 GitHub）：https://github.com/chenyomi/chenyomi.github.io/tree/gh-pages/apps/frontend-interview-bank
 
 生产构建：
 

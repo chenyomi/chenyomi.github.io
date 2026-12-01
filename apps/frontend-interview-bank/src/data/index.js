@@ -4,6 +4,7 @@ import { questions as jsBrowser } from './q-js-browser.js';
 import { questions as frameworks } from './q-frameworks.js';
 import { questions as advanced } from './q-advanced.js';
 import { questions as practice } from './q-practice.js';
+import { questions as java } from './q-java.js';
 
 export { categories };
 
@@ -14,4 +15,5 @@ export const questions = [
   ...frameworks,
   ...advanced,
   ...practice,
+  ...java,
 ];

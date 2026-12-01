@@ -1,5 +1,5 @@
 export const categories = [
-  { name: '全部', desc: '2025–2026 社区与大厂高频前端题，由浅入深覆盖基础、框架、工程化、系统设计与 AI 协同。' },
+  { name: '全部', desc: '2025–2026 社区与大厂高频题：前端全栈向 + Java 后端基础/并发/Spring/中间件与系统设计。' },
   { name: 'HTML / CSS 基础', desc: '语义化、盒模型、布局、选择器与现代 CSS 入门。' },
   { name: 'JavaScript 基础', desc: '类型、作用域、闭包、this、原型与常见坑。' },
   { name: 'JavaScript 进阶', desc: '事件循环、异步、模块、垃圾回收与并发控制。' },
@@ -19,4 +19,11 @@ export const categories = [
   { name: '监控排查', desc: '白屏、错误上报、性能埋点与线上排障。' },
   { name: 'AI 协同', desc: 'Copilot/Cursor 使用、评审 AI 代码与 Prompt 工程。' },
   { name: '测试', desc: '单元测试、组件测试、E2E 与测试策略。' },
+  { name: 'Java 基础', desc: '面向对象、集合入门、泛型、异常与常见语法陷阱。' },
+  { name: '集合框架', desc: 'List/Map/Set 实现对比、HashMap 原理与迭代安全。' },
+  { name: 'JVM', desc: '内存模型、GC、类加载、引用类型与线上排查。' },
+  { name: '并发编程', desc: '锁、volatile、线程池、AQS 与并发容器。' },
+  { name: 'Spring', desc: 'IoC/AOP、事务、Boot 自动配置与 Bean 生命周期。' },
+  { name: '数据库与中间件', desc: 'MySQL 索引事务、Redis、Kafka 与分布式事务。' },
+  { name: 'Java 系统设计', desc: '幂等、秒杀、熔断限流与微服务拆分。' },
 ];

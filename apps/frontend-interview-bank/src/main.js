@@ -8,15 +8,15 @@ const app = document.querySelector('#app');
 app.innerHTML = `
   <main class="page">
     <section class="hero">
-      <p class="eyebrow">Frontend Interview Bank · 2025–2026</p>
-      <h1>前端面试题完整库</h1>
+      <p class="eyebrow">Interview Bank · 2025–2026</p>
+      <h1>面试题完整库</h1>
       <p class="subtitle">
-        按社区与大厂近一年高频讨论整理：由浅入深覆盖 HTML/CSS/JS、TypeScript、React/Vue/Next、
-        工程化、性能、安全、系统设计、手写题与 AI 协同。每题附参考答法，可按分类/难度/关键词检索。
+        按社区与大厂近一年高频讨论整理：前端覆盖 HTML/CSS/JS、TypeScript、React/Vue/Next、工程化与系统设计；
+        另含 Java 基础、集合、JVM、并发、Spring、MySQL/Redis/Kafka 与后端场景题。每题附参考答法，可检索。
       </p>
       <p class="sources">
-        参考脉络：掘金 2026 高频题 / React Fiber 与 RSC 讨论、Vue3&amp;Nuxt 题单、Frontend System Design、
-        Web Vitals(INP)、手撕 Promise/深拷贝/虚拟列表、AI 协同面试趋势。非抄录你现有 SciPixa 业务题。
+        参考脉络：前端高频题 / React Fiber 与 RSC、Vue3&amp;Nuxt、Web Vitals(INP)；Java 侧集合与并发、JVM/GC、
+        Spring Boot 事务与循环依赖、缓存三连、分布式事务与秒杀。非抄录你现有 SciPixa 业务题。
       </p>
       <div class="stat-card">
         <strong id="totalCount">0</strong>
