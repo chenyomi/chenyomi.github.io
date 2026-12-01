@@ -1,0 +1,17 @@
+export const categories = [
+  { name: '全部', desc: '2025–2026 社区与大厂高频 Java 后端题，由浅入深覆盖基础、并发、JVM、Spring、数据与分布式。' },
+  { name: 'Java 基础', desc: '面向对象、关键字、异常、String、泛型与常用 API。' },
+  { name: '集合框架', desc: 'List/Map/Set 实现差异、扩容、遍历与并发容器。' },
+  { name: '并发编程', desc: '线程、锁、AQS、JUC、线程池与可见性。' },
+  { name: 'JVM', desc: '内存模型、GC、类加载、调优与线上排查。' },
+  { name: 'Spring', desc: 'IoC/AOP、Bean 生命周期、事务与自动配置。' },
+  { name: 'Spring Boot / Cloud', desc: '启动原理、配置、微服务组件与治理。' },
+  { name: 'MySQL', desc: '索引、事务隔离、锁、执行计划与优化。' },
+  { name: 'Redis', desc: '数据结构、持久化、缓存策略与高可用。' },
+  { name: '消息队列', desc: 'Kafka/RocketMQ 模型、可靠性、顺序与积压。' },
+  { name: '分布式系统', desc: 'CAP、一致性、分布式锁、限流熔断与 ID。' },
+  { name: '系统设计', desc: '秒杀、Feed、IM、订单等高并发场景拆解。' },
+  { name: '设计模式', desc: '创建型、结构型、行为型与框架中的落地。' },
+  { name: '算法手写', desc: '常见数据结构与高频手撕题口述要点。' },
+  { name: '工程实践', desc: '测试、可观测性、CI/CD、安全与代码质量。' },
+];
