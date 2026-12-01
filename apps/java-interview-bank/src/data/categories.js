@@ -1,0 +1,17 @@
+export const categories = [
+  { name: '全部', desc: '2025–2026 社区与大厂高频 Java / 后端题，由浅入深覆盖基础、并发、JVM、Spring、中间件与系统设计。' },
+  { name: 'Java 基础', desc: '类型、字符串、异常、IO、泛型与常见语法陷阱。' },
+  { name: '面向对象', desc: '封装继承多态、抽象、接口、设计原则。' },
+  { name: '集合框架', desc: 'List/Set/Map、HashMap 源码、并发集合与选型。' },
+  { name: '并发编程', desc: '线程、锁、JUC、ThreadLocal、线程池与并发问题。' },
+  { name: 'JVM', desc: '内存模型、GC、类加载、调优与排查。' },
+  { name: 'Spring', desc: 'IoC/AOP、Bean 生命周期、事务、Boot 自动配置。' },
+  { name: 'MySQL', desc: '索引、事务隔离、锁、SQL 优化与分库分表。' },
+  { name: 'Redis', desc: '数据结构、持久化、缓存策略、高可用与穿透击穿雪崩。' },
+  { name: '消息队列', desc: 'Kafka/RocketMQ 模型、可靠性、顺序与积压。' },
+  { name: '分布式', desc: '一致性、CAP、分布式锁、限流降级与微服务。' },
+  { name: '系统设计', desc: '秒杀、短链、Feed、IM、搜索等高频场景拆解。' },
+  { name: '设计模式', desc: '常见创建型/结构型/行为型模式在业务中的落地。' },
+  { name: '工程实践', desc: '接口设计、异常处理、可观测性、CI/CD 与代码质量。' },
+  { name: '手写题', desc: 'LRU、单例、线程池思路、限流器等高频手撕。' },
+];
