@@ -7,7 +7,7 @@ export const TRACKS = [
   {
     id: 'java',
     name: 'Java',
-    desc: 'Java 基础、集合、JVM、并发、Spring、中间件与后端系统设计。',
+    desc: '数据结构、Java 基础、集合、JVM、并发、Spring、主键/索引与系统设计。',
   },
 ];
 
@@ -34,11 +34,12 @@ export const categories = [
   { name: 'AI 协同', desc: 'Copilot/Cursor 使用、评审 AI 代码与 Prompt 工程。', track: 'frontend' },
   { name: '测试', desc: '单元测试、组件测试、E2E 与测试策略。', track: 'frontend' },
   { name: 'Java 基础', desc: '面向对象、集合入门、泛型、异常与常见语法陷阱。', track: 'java' },
+  { name: '数据结构', desc: '数组链表、栈队列、哈希、二叉树/红黑树/B+Tree 等硬核基础。', track: 'java' },
   { name: '集合框架', desc: 'List/Map/Set 实现对比、HashMap 原理与迭代安全。', track: 'java' },
   { name: 'JVM', desc: '内存模型、GC、类加载、引用类型与线上排查。', track: 'java' },
   { name: '并发编程', desc: '锁、volatile、线程池、AQS 与并发容器。', track: 'java' },
   { name: 'Spring', desc: 'IoC/AOP、事务、Boot 自动配置与 Bean 生命周期。', track: 'java' },
-  { name: '数据库与中间件', desc: 'MySQL 索引事务、Redis、Kafka 与分布式事务。', track: 'java' },
+  { name: '数据库与中间件', desc: '主键类型、索引事务、Redis、Kafka 与分布式事务。', track: 'java' },
   { name: 'Java 系统设计', desc: '幂等、秒杀、熔断限流与微服务拆分。', track: 'java' },
 ];
 
