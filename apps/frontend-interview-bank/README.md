@@ -9,9 +9,9 @@
 - 工程化、性能（含 INP）、安全
 - 状态与数据请求、前端系统设计
 - 手写题、可访问性、监控排查、测试、AI 协同
-- Java 基础、集合框架、JVM、并发编程
-- Spring / Spring Boot、MySQL / Redis / Kafka
-- Java 侧系统设计（幂等、秒杀、熔断限流等）
+- Java：数据结构（数组链表、树/B+Tree）、集合、JVM、并发
+- 数据库主键类型、索引、事务、MyBatis
+- Spring / Spring Boot
 
 ## 本地运行
 
