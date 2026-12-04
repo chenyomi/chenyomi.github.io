@@ -7,7 +7,7 @@
         前端与 Java 分区整理：先选方向，再按分类 / 难度 / 关键词检索。每题附口述向参考答法。
       </p>
       <p class="sources">
-        前端：框架、工程化、性能、系统设计；Java：集合并发、JVM、Spring、中间件与后端场景题。
+        前端：框架、工程化、性能、系统设计；Java：数组链表/树、集合、主键类型与索引、JVM、并发、Spring。
       </p>
       <div class="stat-card">
         <strong id="totalCount">0</strong>
